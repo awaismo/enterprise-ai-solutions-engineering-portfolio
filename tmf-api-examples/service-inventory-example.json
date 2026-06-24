@@ -1,0 +1,34 @@
+{
+  "id": "SVC-200001",
+  "name": "Enterprise Voice AI Service",
+  "state": "active",
+  "serviceType": "Voice AI Agent",
+  "serviceCharacteristic": [
+    {
+      "name": "voiceProvider",
+      "value": "ElevenLabs-style TTS/STT provider"
+    },
+    {
+      "name": "telephonyIntegration",
+      "value": "SIP trunk via SBC"
+    },
+    {
+      "name": "crmIntegration",
+      "value": "Salesforce API"
+    },
+    {
+      "name": "monitoring",
+      "value": "latency, success rate, containment, escalation"
+    }
+  ],
+  "supportingService": [
+    {
+      "name": "Contact Centre Platform",
+      "id": "CC-100"
+    },
+    {
+      "name": "CRM Platform",
+      "id": "CRM-200"
+    }
+  ]
+}

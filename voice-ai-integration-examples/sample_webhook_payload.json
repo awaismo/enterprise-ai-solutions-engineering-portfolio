@@ -1,0 +1,16 @@
+{
+  "event": "voice_ai.intent_detected",
+  "callId": "CALL-123456",
+  "customerId": "CUST-98765",
+  "intent": "card_lost_or_stolen",
+  "confidence": 0.94,
+  "language": "en-GB",
+  "sentiment": "concerned",
+  "recommendedAction": "Block card and transfer to fraud specialist if suspicious transactions are detected",
+  "metadata": {
+    "channel": "voice",
+    "contactCentre": "Amazon Connect",
+    "crm": "Salesforce",
+    "region": "Middle East"
+  }
+}

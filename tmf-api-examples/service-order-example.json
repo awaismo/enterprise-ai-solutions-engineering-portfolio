@@ -1,0 +1,46 @@
+{
+  "id": "SO-100001",
+  "externalId": "ENT-CUST-VOICEAI-001",
+  "category": "Voice AI Enablement",
+  "description": "Provision Voice AI agent integration for enterprise contact centre",
+  "priority": "High",
+  "requestedStartDate": "2026-07-01T09:00:00Z",
+  "relatedParty": [
+    {
+      "role": "Customer",
+      "name": "Example Bank"
+    },
+    {
+      "role": "AccountManager",
+      "name": "Enterprise Sales"
+    }
+  ],
+  "serviceOrderItem": [
+    {
+      "id": "1",
+      "action": "add",
+      "service": {
+        "name": "Voice AI Agent Integration",
+        "serviceType": "Conversational AI",
+        "serviceCharacteristic": [
+          {
+            "name": "contactCentrePlatform",
+            "value": "Amazon Connect"
+          },
+          {
+            "name": "crmPlatform",
+            "value": "Salesforce Service Cloud"
+          },
+          {
+            "name": "languageSupport",
+            "value": "English, Arabic"
+          },
+          {
+            "name": "securityModel",
+            "value": "OAuth2, private API gateway, audit logging"
+          }
+        ]
+      }
+    }
+  ]
+}

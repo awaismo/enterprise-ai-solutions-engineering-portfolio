@@ -1,0 +1,13 @@
+flowchart TB
+    User[Business User / Agent] --> Channel[Voice, Chat, Web, WhatsApp]
+    Channel --> Orchestrator[AI Orchestration Layer]
+    Orchestrator --> Guardrails[Policy, Security, PII Controls]
+    Orchestrator --> Model[LLM / Voice AI Model]
+    Orchestrator --> Tools[MCP / Tool Layer]
+    Tools --> CRM[CRM]
+    Tools --> ERP[ERP]
+    Tools --> OSSBSS[OSS/BSS]
+    Tools --> Data[Enterprise Data Platform]
+    Data --> Knowledge[Semantic Layer / Knowledge Graph]
+    Knowledge --> Model
+    Orchestrator --> Logs[Audit, Metrics, Observability]
